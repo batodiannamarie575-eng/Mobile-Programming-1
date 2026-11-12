@@ -1,5 +1,5 @@
 let name = ["Dianna", "Rowelyn", "Sofia", "Jeruel"];
-let age = [20, 17, 16, 11];
+let age = [20, 18, 17, 10];
 let yearLevel = ["3rd Year", "Grade 12", "Grade 11", "Grade 6"];
 
 for (let i = 0; i < age.length; i++) {
