@@ -1,1 +1,1 @@
-export { default } from './Activity 5/App';
+export { default } from './Activity 6/App';
