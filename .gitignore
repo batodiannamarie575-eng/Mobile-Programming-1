@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+node_modules/
+.expo/
+=======
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
 # dependencies
@@ -39,3 +43,4 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+>>>>>>> fa58fc8b563a86c8bb06aca7f74243d5a9f4d5b7
